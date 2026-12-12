@@ -60,7 +60,28 @@ Weighing Machines </br>
 ## CIRCUIT DIAGRAM
 
 ## PROGRAM
+```
+int led = 7;
+int sw1 = 2;
 
+void setup() 
+{
+  pinMode(7,OUTPUT);  
+  pinMode(2,INPUT);
+}
+
+void loop() 
+{
+  digitalWrite(7,HIGH);
+  delay(1500);
+  digitalWrite(7,LOW);
+  delay(1500);
+}
+```
 ## OUTPUT
+## ON
+<img width="1552" height="965" alt="Screenshot 2026-12-12 101151" src="https://github.com/user-attachments/assets/e81d38df-9668-4d13-9fbc-bfaadc9e9124" />
+## OFF 
+<img width="1211" height="653" alt="Screenshot 2026-12-12 101333" src="https://github.com/user-attachments/assets/fb18f132-d20c-4964-9449-2ae66897b19f" />
 
 ## RESULT
