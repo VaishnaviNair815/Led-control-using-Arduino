@@ -1,5 +1,6 @@
 # Led-control-using-Arduino
-
+# NAME:Vaishnavi R Nair
+# REGISTOR:212224110058
 ## AIM
 To design and implement a system for LED control using an Arduino microcontroller and a push button.
 
@@ -61,21 +62,22 @@ Weighing Machines </br>
 
 ## PROGRAM
 ```
-int led = 7;
-int sw1 = 2;
+const int buttonPin = 2;     // the number of the pushbutton pin
+const int ledPin =  13;   
+int buttonState = 0;  
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  pinMode(buttonPin, INPUT);
 
-void setup() 
-{
-  pinMode(7,OUTPUT);  
-  pinMode(2,INPUT);
 }
-
-void loop() 
-{
-  digitalWrite(7,HIGH);
-  delay(1500);
-  digitalWrite(7,LOW);
-  delay(1500);
+void loop() {
+ buttonState = digitalRead(buttonPin);
+  if (buttonState == HIGH) {
+    digitalWrite(ledPin, HIGH);
+  } 
+  else {
+    digitalWrite(ledPin, LOW);
+  }
 }
 ```
 ## OUTPUT
